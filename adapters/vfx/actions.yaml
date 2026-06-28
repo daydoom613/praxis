@@ -1,0 +1,36 @@
+templates:
+  - id: cloth_fix
+    intents: [remediation_cloth]
+    keywords: [clip, clipping, cloth, cape]
+    action: Adjust Houdini collision tolerance (+0.02) and run low-res test simulation
+    owner: Pipeline (automated)
+    owner_from_risk: primary_resource
+    action_type: execute_script
+    priority: critical
+    base_confidence: 0.94
+    estimated_hours: 2.0
+
+  - id: lighting_reassign
+    intents: [remediation_lighting, qc_feedback]
+    keywords: [light, lighting, flat]
+    action: Reassign lighting adjustment to available mid-level artist
+    owner: Lighting Lead
+    owner_from_risk: secondary_resource
+    action_type: assign
+    priority: high
+    base_confidence: 0.87
+    estimated_hours: 3.0
+
+  - id: render_route
+    keywords: [render, power, node]
+    action: Route render job to healthy render node (avoid infrastructure alert)
+    owner: IT (automated)
+    action_type: route_render
+    priority: high
+    base_confidence: 0.91
+    estimated_hours: 0.5
+
+fallback:
+  action: Escalate QC note to VFX supervisor for manual review
+  owner: VFX Supervisor
+  action_type: escalate

@@ -1,0 +1,23 @@
+domain: saas_sales
+name: SaaS Sales & Customer Success
+
+primary_entity:
+  type: deal
+  label: Deal
+  id_prefix: deal_
+  graph_label: Deal
+
+nodes:
+  - Account
+  - Deal
+  - Contact
+  - Ticket
+  - UsageSignal
+  - Renewal
+
+edges:
+  - OWNS
+  - INFLUENCES
+  - SUPPORTS
+  - AT_RISK
+  - IMPACTS_RENEWAL

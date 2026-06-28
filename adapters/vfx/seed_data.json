@@ -1,0 +1,1373 @@
+{
+  "studio_name": "Nature Guru Creations",
+  "stats": {
+    "total_projects": 10,
+    "active_projects": 5,
+    "total_interactions": 146,
+    "total_nbas": 146,
+    "approved_nbas": 127,
+    "pending_nbas": 10,
+    "total_events": 480,
+    "memory_patterns": 15,
+    "graph_nodes": 97,
+    "data_from": "2025-06-28T12:00:00+00:00",
+    "data_to": "2026-06-28T12:00:00+00:00"
+  },
+  "projects": [
+    {
+      "id": "project_film_x",
+      "name": "Film X \u2014 Hero Sequence",
+      "client_name": "Studio Pictures",
+      "status": "active",
+      "deadline": "2026-07-02",
+      "risk_level": "high",
+      "created_at": "2025-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "project_neon_drift",
+      "name": "Neon Drift \u2014 Car Chase",
+      "client_name": "StreamVault Media",
+      "status": "active",
+      "deadline": "2026-08-15",
+      "risk_level": "medium",
+      "created_at": "2025-09-26T12:00:00+00:00"
+    },
+    {
+      "id": "project_last_monsoon",
+      "name": "The Last Monsoon \u2014 Rain FX",
+      "client_name": "Monsoon Pictures",
+      "status": "completed",
+      "deadline": "2025-09-30",
+      "risk_level": "low",
+      "created_at": "2025-07-28T12:00:00+00:00"
+    },
+    {
+      "id": "project_orion_s2",
+      "name": "Orion Series S2 \u2014 Episode 3",
+      "client_name": "Orion Streaming",
+      "status": "active",
+      "deadline": "2026-09-01",
+      "risk_level": "low",
+      "created_at": "2025-10-26T12:00:00+00:00"
+    },
+    {
+      "id": "project_crimson_peak",
+      "name": "Crimson Peak \u2014 Dragon Creature",
+      "client_name": "Aurora Films",
+      "status": "completed",
+      "deadline": "2025-11-20",
+      "risk_level": "low",
+      "created_at": "2025-08-27T12:00:00+00:00"
+    },
+    {
+      "id": "project_skyline",
+      "name": "Skyline Rewind \u2014 City Destruction",
+      "client_name": "Studio Pictures",
+      "status": "archived",
+      "deadline": "2025-12-15",
+      "risk_level": "low",
+      "created_at": "2025-08-12T12:00:00+00:00"
+    },
+    {
+      "id": "project_echoes_mars",
+      "name": "Echoes of Mars \u2014 Environment",
+      "client_name": "Aurora Films",
+      "status": "active",
+      "deadline": "2026-07-20",
+      "risk_level": "high",
+      "created_at": "2026-01-14T12:00:00+00:00"
+    },
+    {
+      "id": "project_titan_cinematic",
+      "name": "Titan Games \u2014 Launch Cinematic",
+      "client_name": "Titan Games",
+      "status": "on_hold",
+      "deadline": "2026-10-01",
+      "risk_level": "medium",
+      "created_at": "2026-03-05T12:00:00+00:00"
+    },
+    {
+      "id": "project_midnight_express",
+      "name": "Midnight Express \u2014 Train Sequence",
+      "client_name": "StreamVault Media",
+      "status": "delivered",
+      "deadline": "2026-03-01",
+      "risk_level": "low",
+      "created_at": "2025-11-25T12:00:00+00:00"
+    },
+    {
+      "id": "project_silent_waters",
+      "name": "Silent Waters \u2014 Underwater",
+      "client_name": "Monsoon Pictures",
+      "status": "active",
+      "deadline": "2026-08-30",
+      "risk_level": "low",
+      "created_at": "2026-02-03T12:00:00+00:00"
+    }
+  ],
+  "memory_patterns": [
+    {
+      "issue_type": "cloth_clipping",
+      "issue_text": "cape clipping through armor cloth simulation interpenetration collision",
+      "resolution": "Adjust Houdini collision tolerance +0.02 and run low-res test sim",
+      "success_count": 8,
+      "failure_count": 1,
+      "last_used": "2026-06-15T08:03:01+00:00"
+    },
+    {
+      "issue_type": "lighting_flat",
+      "issue_text": "lighting too flat key light insufficient contrast dull",
+      "resolution": "Increase key light intensity 15% and add subtle rim light",
+      "success_count": 9,
+      "failure_count": 0,
+      "last_used": "2026-04-03T05:15:10+00:00"
+    },
+    {
+      "issue_type": "render_failure",
+      "issue_text": "render failed power fluctuation node crash overnight",
+      "resolution": "Route render job to secondary GPU node with stable power",
+      "success_count": 14,
+      "failure_count": 1,
+      "last_used": "2026-06-06T01:57:55+00:00"
+    },
+    {
+      "issue_type": "hair_sim",
+      "issue_text": "hair simulation exploding groom instability flickering",
+      "resolution": "Reduce substeps, increase constraint iterations on groom guide curves",
+      "success_count": 9,
+      "failure_count": 1,
+      "last_used": "2026-05-13T01:19:01+00:00"
+    },
+    {
+      "issue_type": "texture_resolution",
+      "issue_text": "texture resolution too low visible pixelation close-up",
+      "resolution": "Re-export UDIM tiles at 4K and rebake displacement maps",
+      "success_count": 24,
+      "failure_count": 0,
+      "last_used": "2026-06-26T10:48:03+00:00"
+    },
+    {
+      "issue_type": "roto_edge",
+      "issue_text": "roto edge soft matte spill green screen",
+      "resolution": "Expand matte edge 2px, apply light wrap in comp",
+      "success_count": 7,
+      "failure_count": 0,
+      "last_used": "2026-04-24T08:20:45+00:00"
+    },
+    {
+      "issue_type": "fx_density",
+      "issue_text": "fx smoke density too heavy obscures character",
+      "resolution": "Reduce voxel size multiplier and adjust buoyancy rate",
+      "success_count": 11,
+      "failure_count": 0,
+      "last_used": "2026-05-22T18:48:23+00:00"
+    },
+    {
+      "issue_type": "missing_plates",
+      "issue_text": "missing camera plate client delivery delayed",
+      "resolution": "Escalate to client producer, assign temp hold comp with slate",
+      "success_count": 28,
+      "failure_count": 3,
+      "last_used": "2026-04-10T07:05:02+00:00"
+    },
+    {
+      "issue_type": "color_grade",
+      "issue_text": "color grade too warm skin tones pushed red",
+      "resolution": "Apply show LUT v3 and rebalance midtones in ACEScg",
+      "success_count": 14,
+      "failure_count": 0,
+      "last_used": "2026-04-28T17:43:59+00:00"
+    },
+    {
+      "issue_type": "motion_blur",
+      "issue_text": "motion blur stuttering double exposure animation",
+      "resolution": "Increase shutter angle to 180, verify motion vectors cache",
+      "success_count": 8,
+      "failure_count": 0,
+      "last_used": "2026-04-22T15:36:15+00:00"
+    },
+    {
+      "issue_type": "muscle_sim",
+      "issue_text": "muscle simulation jiggle overshoot character run",
+      "resolution": "Stiffen muscle constraint stiffness by 12%",
+      "success_count": 18,
+      "failure_count": 2,
+      "last_used": "2026-06-15T13:55:08+00:00"
+    },
+    {
+      "issue_type": "lookdev_spec",
+      "issue_text": "lookdev specular too hot blown highlights metal",
+      "resolution": "Reduce specular intensity and increase roughness on hero shader",
+      "success_count": 24,
+      "failure_count": 3,
+      "last_used": "2026-04-05T14:21:04+00:00"
+    },
+    {
+      "issue_type": "cache_version",
+      "issue_text": "wrong cache version loaded downstream outdated alembic",
+      "resolution": "Invalidate downstream caches and bump version metadata on graph",
+      "success_count": 8,
+      "failure_count": 1,
+      "last_used": "2026-05-27T10:30:09+00:00"
+    },
+    {
+      "issue_type": "comp_edge",
+      "issue_text": "comp edge fringing chromatic aberration plate mismatch",
+      "resolution": "Apply edge blur 0.5px and match grain from reference plate",
+      "success_count": 22,
+      "failure_count": 0,
+      "last_used": "2026-05-30T20:33:42+00:00"
+    },
+    {
+      "issue_type": "fx_timing",
+      "issue_text": "fx explosion timing off two frames early",
+      "resolution": "Slide simulation start frame +2 and re-cache",
+      "success_count": 21,
+      "failure_count": 2,
+      "last_used": "2026-04-22T23:45:24+00:00"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "client_studio_pictures",
+        "label": "Client",
+        "name": "Studio Pictures"
+      },
+      {
+        "id": "client_streamvault",
+        "label": "Client",
+        "name": "StreamVault Media"
+      },
+      {
+        "id": "client_aurora",
+        "label": "Client",
+        "name": "Aurora Films"
+      },
+      {
+        "id": "client_titan",
+        "label": "Client",
+        "name": "Titan Games"
+      },
+      {
+        "id": "client_orion",
+        "label": "Client",
+        "name": "Orion Streaming"
+      },
+      {
+        "id": "client_monsoon",
+        "label": "Client",
+        "name": "Monsoon Pictures"
+      },
+      {
+        "id": "project_film_x",
+        "label": "Project",
+        "name": "Film X \u2014 Hero Sequence",
+        "status": "active",
+        "risk_level": "high",
+        "deadline": "2026-07-02"
+      },
+      {
+        "id": "seq_film_x",
+        "label": "Sequence",
+        "name": "Hero Sequence"
+      },
+      {
+        "id": "shot_101",
+        "label": "Shot",
+        "name": "Shot 101",
+        "status": "in_progress",
+        "project_id": "project_film_x",
+        "frame_range": "1101-1201"
+      },
+      {
+        "id": "shot_102",
+        "label": "Shot",
+        "name": "Shot 102",
+        "status": "in_progress",
+        "project_id": "project_film_x",
+        "frame_range": "1102-1202"
+      },
+      {
+        "id": "shot_105",
+        "label": "Shot",
+        "name": "Shot 105",
+        "status": "in_progress",
+        "project_id": "project_film_x",
+        "frame_range": "1105-1205"
+      },
+      {
+        "id": "shot_108",
+        "label": "Shot",
+        "name": "Shot 108",
+        "status": "blocked",
+        "project_id": "project_film_x",
+        "frame_range": "1108-1208"
+      },
+      {
+        "id": "shot_112",
+        "label": "Shot",
+        "name": "Shot 112",
+        "status": "blocked",
+        "project_id": "project_film_x",
+        "frame_range": "1112-1212"
+      },
+      {
+        "id": "shot_115",
+        "label": "Shot",
+        "name": "Shot 115",
+        "status": "in_progress",
+        "project_id": "project_film_x",
+        "frame_range": "1115-1215"
+      },
+      {
+        "id": "shot_120",
+        "label": "Shot",
+        "name": "Shot 120",
+        "status": "in_progress",
+        "project_id": "project_film_x",
+        "frame_range": "1120-1220"
+      },
+      {
+        "id": "project_neon_drift",
+        "label": "Project",
+        "name": "Neon Drift \u2014 Car Chase",
+        "status": "active",
+        "risk_level": "medium",
+        "deadline": "2026-08-15"
+      },
+      {
+        "id": "seq_neon_drift",
+        "label": "Sequence",
+        "name": "Chase Act 2"
+      },
+      {
+        "id": "shot_201",
+        "label": "Shot",
+        "name": "Shot 201",
+        "status": "in_progress",
+        "project_id": "project_neon_drift",
+        "frame_range": "1201-1301"
+      },
+      {
+        "id": "shot_205",
+        "label": "Shot",
+        "name": "Shot 205",
+        "status": "in_progress",
+        "project_id": "project_neon_drift",
+        "frame_range": "1205-1305"
+      },
+      {
+        "id": "shot_210",
+        "label": "Shot",
+        "name": "Shot 210",
+        "status": "in_progress",
+        "project_id": "project_neon_drift",
+        "frame_range": "1210-1310"
+      },
+      {
+        "id": "shot_215",
+        "label": "Shot",
+        "name": "Shot 215",
+        "status": "in_progress",
+        "project_id": "project_neon_drift",
+        "frame_range": "1215-1315"
+      },
+      {
+        "id": "shot_220",
+        "label": "Shot",
+        "name": "Shot 220",
+        "status": "in_progress",
+        "project_id": "project_neon_drift",
+        "frame_range": "1220-1320"
+      },
+      {
+        "id": "project_last_monsoon",
+        "label": "Project",
+        "name": "The Last Monsoon \u2014 Rain FX",
+        "status": "completed",
+        "risk_level": "low",
+        "deadline": "2025-09-30"
+      },
+      {
+        "id": "seq_last_monsoon",
+        "label": "Sequence",
+        "name": "Monsoon Finale"
+      },
+      {
+        "id": "shot_301",
+        "label": "Shot",
+        "name": "Shot 301",
+        "status": "approved",
+        "project_id": "project_last_monsoon",
+        "frame_range": "1301-1401"
+      },
+      {
+        "id": "shot_305",
+        "label": "Shot",
+        "name": "Shot 305",
+        "status": "approved",
+        "project_id": "project_last_monsoon",
+        "frame_range": "1305-1405"
+      },
+      {
+        "id": "shot_310",
+        "label": "Shot",
+        "name": "Shot 310",
+        "status": "approved",
+        "project_id": "project_last_monsoon",
+        "frame_range": "1310-1410"
+      },
+      {
+        "id": "shot_312",
+        "label": "Shot",
+        "name": "Shot 312",
+        "status": "approved",
+        "project_id": "project_last_monsoon",
+        "frame_range": "1312-1412"
+      },
+      {
+        "id": "project_orion_s2",
+        "label": "Project",
+        "name": "Orion Series S2 \u2014 Episode 3",
+        "status": "active",
+        "risk_level": "low",
+        "deadline": "2026-09-01"
+      },
+      {
+        "id": "seq_orion_s2",
+        "label": "Sequence",
+        "name": "Ep3 VFX"
+      },
+      {
+        "id": "shot_401",
+        "label": "Shot",
+        "name": "Shot 401",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1401-1501"
+      },
+      {
+        "id": "shot_405",
+        "label": "Shot",
+        "name": "Shot 405",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1405-1505"
+      },
+      {
+        "id": "shot_410",
+        "label": "Shot",
+        "name": "Shot 410",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1410-1510"
+      },
+      {
+        "id": "shot_415",
+        "label": "Shot",
+        "name": "Shot 415",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1415-1515"
+      },
+      {
+        "id": "shot_420",
+        "label": "Shot",
+        "name": "Shot 420",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1420-1520"
+      },
+      {
+        "id": "shot_425",
+        "label": "Shot",
+        "name": "Shot 425",
+        "status": "in_progress",
+        "project_id": "project_orion_s2",
+        "frame_range": "1425-1525"
+      },
+      {
+        "id": "project_crimson_peak",
+        "label": "Project",
+        "name": "Crimson Peak \u2014 Dragon Creature",
+        "status": "completed",
+        "risk_level": "low",
+        "deadline": "2025-11-20"
+      },
+      {
+        "id": "seq_crimson_peak",
+        "label": "Sequence",
+        "name": "Dragon Battle"
+      },
+      {
+        "id": "shot_501",
+        "label": "Shot",
+        "name": "Shot 501",
+        "status": "approved",
+        "project_id": "project_crimson_peak",
+        "frame_range": "1501-1601"
+      },
+      {
+        "id": "shot_505",
+        "label": "Shot",
+        "name": "Shot 505",
+        "status": "approved",
+        "project_id": "project_crimson_peak",
+        "frame_range": "1505-1605"
+      },
+      {
+        "id": "shot_510",
+        "label": "Shot",
+        "name": "Shot 510",
+        "status": "approved",
+        "project_id": "project_crimson_peak",
+        "frame_range": "1510-1610"
+      },
+      {
+        "id": "shot_515",
+        "label": "Shot",
+        "name": "Shot 515",
+        "status": "approved",
+        "project_id": "project_crimson_peak",
+        "frame_range": "1515-1615"
+      },
+      {
+        "id": "project_skyline",
+        "label": "Project",
+        "name": "Skyline Rewind \u2014 City Destruction",
+        "status": "archived",
+        "risk_level": "low",
+        "deadline": "2025-12-15"
+      },
+      {
+        "id": "seq_skyline",
+        "label": "Sequence",
+        "name": "Destruction Beat"
+      },
+      {
+        "id": "shot_601",
+        "label": "Shot",
+        "name": "Shot 601",
+        "status": "delivered",
+        "project_id": "project_skyline",
+        "frame_range": "1601-1701"
+      },
+      {
+        "id": "shot_605",
+        "label": "Shot",
+        "name": "Shot 605",
+        "status": "delivered",
+        "project_id": "project_skyline",
+        "frame_range": "1605-1705"
+      },
+      {
+        "id": "shot_610",
+        "label": "Shot",
+        "name": "Shot 610",
+        "status": "delivered",
+        "project_id": "project_skyline",
+        "frame_range": "1610-1710"
+      },
+      {
+        "id": "project_echoes_mars",
+        "label": "Project",
+        "name": "Echoes of Mars \u2014 Environment",
+        "status": "active",
+        "risk_level": "high",
+        "deadline": "2026-07-20"
+      },
+      {
+        "id": "seq_echoes_mars",
+        "label": "Sequence",
+        "name": "Mars Surface"
+      },
+      {
+        "id": "shot_701",
+        "label": "Shot",
+        "name": "Shot 701",
+        "status": "in_progress",
+        "project_id": "project_echoes_mars",
+        "frame_range": "1701-1801"
+      },
+      {
+        "id": "shot_705",
+        "label": "Shot",
+        "name": "Shot 705",
+        "status": "in_progress",
+        "project_id": "project_echoes_mars",
+        "frame_range": "1705-1805"
+      },
+      {
+        "id": "shot_710",
+        "label": "Shot",
+        "name": "Shot 710",
+        "status": "in_progress",
+        "project_id": "project_echoes_mars",
+        "frame_range": "1710-1810"
+      },
+      {
+        "id": "shot_715",
+        "label": "Shot",
+        "name": "Shot 715",
+        "status": "in_progress",
+        "project_id": "project_echoes_mars",
+        "frame_range": "1715-1815"
+      },
+      {
+        "id": "shot_720",
+        "label": "Shot",
+        "name": "Shot 720",
+        "status": "in_progress",
+        "project_id": "project_echoes_mars",
+        "frame_range": "1720-1820"
+      },
+      {
+        "id": "project_titan_cinematic",
+        "label": "Project",
+        "name": "Titan Games \u2014 Launch Cinematic",
+        "status": "on_hold",
+        "risk_level": "medium",
+        "deadline": "2026-10-01"
+      },
+      {
+        "id": "seq_titan_cinematic",
+        "label": "Sequence",
+        "name": "Launch Trailer"
+      },
+      {
+        "id": "shot_801",
+        "label": "Shot",
+        "name": "Shot 801",
+        "status": "in_progress",
+        "project_id": "project_titan_cinematic",
+        "frame_range": "1801-1901"
+      },
+      {
+        "id": "shot_805",
+        "label": "Shot",
+        "name": "Shot 805",
+        "status": "in_progress",
+        "project_id": "project_titan_cinematic",
+        "frame_range": "1805-1905"
+      },
+      {
+        "id": "project_midnight_express",
+        "label": "Project",
+        "name": "Midnight Express \u2014 Train Sequence",
+        "status": "delivered",
+        "risk_level": "low",
+        "deadline": "2026-03-01"
+      },
+      {
+        "id": "seq_midnight_express",
+        "label": "Sequence",
+        "name": "Train Roof Fight"
+      },
+      {
+        "id": "shot_901",
+        "label": "Shot",
+        "name": "Shot 901",
+        "status": "in_progress",
+        "project_id": "project_midnight_express",
+        "frame_range": "1901-2001"
+      },
+      {
+        "id": "shot_905",
+        "label": "Shot",
+        "name": "Shot 905",
+        "status": "in_progress",
+        "project_id": "project_midnight_express",
+        "frame_range": "1905-2005"
+      },
+      {
+        "id": "shot_910",
+        "label": "Shot",
+        "name": "Shot 910",
+        "status": "in_progress",
+        "project_id": "project_midnight_express",
+        "frame_range": "1910-2010"
+      },
+      {
+        "id": "shot_915",
+        "label": "Shot",
+        "name": "Shot 915",
+        "status": "in_progress",
+        "project_id": "project_midnight_express",
+        "frame_range": "1915-2015"
+      },
+      {
+        "id": "project_silent_waters",
+        "label": "Project",
+        "name": "Silent Waters \u2014 Underwater",
+        "status": "active",
+        "risk_level": "low",
+        "deadline": "2026-08-30"
+      },
+      {
+        "id": "seq_silent_waters",
+        "label": "Sequence",
+        "name": "Deep Dive"
+      },
+      {
+        "id": "shot_1001",
+        "label": "Shot",
+        "name": "Shot 1001",
+        "status": "in_progress",
+        "project_id": "project_silent_waters",
+        "frame_range": "2001-2101"
+      },
+      {
+        "id": "shot_1005",
+        "label": "Shot",
+        "name": "Shot 1005",
+        "status": "in_progress",
+        "project_id": "project_silent_waters",
+        "frame_range": "2005-2105"
+      },
+      {
+        "id": "shot_1010",
+        "label": "Shot",
+        "name": "Shot 1010",
+        "status": "in_progress",
+        "project_id": "project_silent_waters",
+        "frame_range": "2010-2110"
+      },
+      {
+        "id": "asset_rig",
+        "label": "Asset",
+        "name": "HeroRig_v12",
+        "department": "rigging"
+      },
+      {
+        "id": "asset_anim",
+        "label": "Asset",
+        "name": "HeroAnim_v8",
+        "department": "animation"
+      },
+      {
+        "id": "asset_cloth",
+        "label": "Asset",
+        "name": "CapeClothSim_v3",
+        "department": "cloth_sim"
+      },
+      {
+        "id": "asset_light",
+        "label": "Asset",
+        "name": "Lighting_Key_v2",
+        "department": "lighting"
+      },
+      {
+        "id": "asset_comp",
+        "label": "Asset",
+        "name": "Comp_Final_v1",
+        "department": "compositing"
+      },
+      {
+        "id": "milestone_film_x",
+        "label": "Milestone",
+        "name": "Film X Client Delivery",
+        "due_in_hours": 48
+      },
+      {
+        "id": "artist_a",
+        "label": "Artist",
+        "name": "Raj Kapoor",
+        "department": "cloth_sim",
+        "status": "offline",
+        "capacity": 0.0
+      },
+      {
+        "id": "artist_b",
+        "label": "Artist",
+        "name": "Maya Chen",
+        "department": "lighting",
+        "status": "online",
+        "capacity": 0.4
+      },
+      {
+        "id": "artist_c",
+        "label": "Artist",
+        "name": "Dev Patel",
+        "department": "compositing",
+        "status": "online",
+        "capacity": 0.6
+      },
+      {
+        "id": "artist_d",
+        "label": "Artist",
+        "name": "Anita Rao",
+        "department": "modeling",
+        "status": "online",
+        "capacity": 0.7
+      },
+      {
+        "id": "artist_e",
+        "label": "Artist",
+        "name": "Carlos Mendez",
+        "department": "rigging",
+        "status": "online",
+        "capacity": 0.5
+      },
+      {
+        "id": "artist_f",
+        "label": "Artist",
+        "name": "Yuki Tanaka",
+        "department": "animation",
+        "status": "offline",
+        "capacity": 0.0
+      },
+      {
+        "id": "artist_g",
+        "label": "Artist",
+        "name": "Sarah O'Brien",
+        "department": "fx",
+        "status": "online",
+        "capacity": 0.8
+      },
+      {
+        "id": "artist_h",
+        "label": "Artist",
+        "name": "Priya Nair",
+        "department": "grooming",
+        "status": "online",
+        "capacity": 0.55
+      },
+      {
+        "id": "artist_i",
+        "label": "Artist",
+        "name": "Marcus Webb",
+        "department": "lookdev",
+        "status": "online",
+        "capacity": 0.65
+      },
+      {
+        "id": "artist_j",
+        "label": "Artist",
+        "name": "Lin Wei",
+        "department": "texturing",
+        "status": "online",
+        "capacity": 0.75
+      },
+      {
+        "id": "artist_k",
+        "label": "Artist",
+        "name": "Omar Hassan",
+        "department": "lighting",
+        "status": "online",
+        "capacity": 0.3
+      },
+      {
+        "id": "artist_l",
+        "label": "Artist",
+        "name": "Elena Volkov",
+        "department": "compositing",
+        "status": "online",
+        "capacity": 0.9
+      },
+      {
+        "id": "artist_m",
+        "label": "Artist",
+        "name": "James Holt",
+        "department": "muscle_sim",
+        "status": "online",
+        "capacity": 0.45
+      },
+      {
+        "id": "artist_n",
+        "label": "Artist",
+        "name": "Fatima Ali",
+        "department": "cloth_modeling",
+        "status": "online",
+        "capacity": 0.5
+      },
+      {
+        "id": "artist_o",
+        "label": "Artist",
+        "name": "Tom Berg",
+        "department": "fx",
+        "status": "offline",
+        "capacity": 0.0
+      },
+      {
+        "id": "artist_p",
+        "label": "Artist",
+        "name": "Sofia Reyes",
+        "department": "animation",
+        "status": "online",
+        "capacity": 0.6
+      },
+      {
+        "id": "artist_q",
+        "label": "Artist",
+        "name": "Kenji Yamamoto",
+        "department": "hair_sim",
+        "status": "online",
+        "capacity": 0.7
+      },
+      {
+        "id": "artist_r",
+        "label": "Artist",
+        "name": "Amara Singh",
+        "department": "concept",
+        "status": "online",
+        "capacity": 0.4
+      },
+      {
+        "id": "node_a",
+        "label": "RenderNode",
+        "name": "Render Node A \u2014 Bangalore",
+        "status": "power_alert",
+        "gpus": 8
+      },
+      {
+        "id": "node_b",
+        "label": "RenderNode",
+        "name": "Render Node B \u2014 Bangalore",
+        "status": "healthy",
+        "gpus": 8
+      },
+      {
+        "id": "node_c",
+        "label": "RenderNode",
+        "name": "Render Node C \u2014 Remote",
+        "status": "healthy",
+        "gpus": 4
+      },
+      {
+        "id": "node_d",
+        "label": "RenderNode",
+        "name": "Render Node D \u2014 Client VPN",
+        "status": "maintenance",
+        "gpus": 4
+      }
+    ],
+    "edges": [
+      {
+        "source": "project_film_x",
+        "target": "client_studio_pictures",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_film_x",
+        "target": "seq_film_x",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_101",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_102",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_105",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_108",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_112",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_115",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_film_x",
+        "target": "shot_120",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_neon_drift",
+        "target": "client_streamvault",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_neon_drift",
+        "target": "seq_neon_drift",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_neon_drift",
+        "target": "shot_201",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_neon_drift",
+        "target": "shot_205",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_neon_drift",
+        "target": "shot_210",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_neon_drift",
+        "target": "shot_215",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_neon_drift",
+        "target": "shot_220",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_last_monsoon",
+        "target": "client_monsoon",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_last_monsoon",
+        "target": "seq_last_monsoon",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_last_monsoon",
+        "target": "shot_301",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_last_monsoon",
+        "target": "shot_305",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_last_monsoon",
+        "target": "shot_310",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_last_monsoon",
+        "target": "shot_312",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_orion_s2",
+        "target": "client_orion",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_orion_s2",
+        "target": "seq_orion_s2",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_401",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_405",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_410",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_415",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_420",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_orion_s2",
+        "target": "shot_425",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_crimson_peak",
+        "target": "client_aurora",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_crimson_peak",
+        "target": "seq_crimson_peak",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_crimson_peak",
+        "target": "shot_501",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_crimson_peak",
+        "target": "shot_505",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_crimson_peak",
+        "target": "shot_510",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_crimson_peak",
+        "target": "shot_515",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_skyline",
+        "target": "client_studio_pictures",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_skyline",
+        "target": "seq_skyline",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_skyline",
+        "target": "shot_601",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_skyline",
+        "target": "shot_605",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_skyline",
+        "target": "shot_610",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_echoes_mars",
+        "target": "client_aurora",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_echoes_mars",
+        "target": "seq_echoes_mars",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_echoes_mars",
+        "target": "shot_701",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_echoes_mars",
+        "target": "shot_705",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_echoes_mars",
+        "target": "shot_710",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_echoes_mars",
+        "target": "shot_715",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_echoes_mars",
+        "target": "shot_720",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_titan_cinematic",
+        "target": "client_titan",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_titan_cinematic",
+        "target": "seq_titan_cinematic",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_titan_cinematic",
+        "target": "shot_801",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_titan_cinematic",
+        "target": "shot_805",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_midnight_express",
+        "target": "client_streamvault",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_midnight_express",
+        "target": "seq_midnight_express",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_midnight_express",
+        "target": "shot_901",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_midnight_express",
+        "target": "shot_905",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_midnight_express",
+        "target": "shot_910",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_midnight_express",
+        "target": "shot_915",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "project_silent_waters",
+        "target": "client_monsoon",
+        "type": "BILLED_TO"
+      },
+      {
+        "source": "project_silent_waters",
+        "target": "seq_silent_waters",
+        "type": "HAS_SEQUENCE"
+      },
+      {
+        "source": "seq_silent_waters",
+        "target": "shot_1001",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_silent_waters",
+        "target": "shot_1005",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "seq_silent_waters",
+        "target": "shot_1010",
+        "type": "CONTAINS_SHOT"
+      },
+      {
+        "source": "shot_105",
+        "target": "asset_rig",
+        "type": "USES_ASSET"
+      },
+      {
+        "source": "asset_rig",
+        "target": "asset_anim",
+        "type": "DEPENDS_ON"
+      },
+      {
+        "source": "asset_anim",
+        "target": "asset_cloth",
+        "type": "PASSES_CACHE_TO"
+      },
+      {
+        "source": "asset_cloth",
+        "target": "asset_light",
+        "type": "PASSES_CACHE_TO"
+      },
+      {
+        "source": "asset_light",
+        "target": "asset_comp",
+        "type": "PASSES_CACHE_TO"
+      },
+      {
+        "source": "asset_rig",
+        "target": "artist_e",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "asset_anim",
+        "target": "artist_f",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "asset_cloth",
+        "target": "artist_a",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "asset_light",
+        "target": "artist_b",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "asset_comp",
+        "target": "artist_c",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_105",
+        "target": "milestone_film_x",
+        "type": "IMPACTS_DELIVERY"
+      },
+      {
+        "source": "shot_108",
+        "target": "asset_cloth",
+        "type": "BLOCKED_BY"
+      },
+      {
+        "source": "shot_112",
+        "target": "asset_cloth",
+        "type": "BLOCKED_BY"
+      },
+      {
+        "source": "node_a",
+        "target": "asset_cloth",
+        "type": "PROCESSES"
+      },
+      {
+        "source": "node_b",
+        "target": "asset_light",
+        "type": "PROCESSES"
+      },
+      {
+        "source": "node_c",
+        "target": "asset_comp",
+        "type": "PROCESSES"
+      },
+      {
+        "source": "shot_101",
+        "target": "artist_a",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_201",
+        "target": "artist_b",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_301",
+        "target": "artist_c",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_401",
+        "target": "artist_d",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_501",
+        "target": "artist_e",
+        "type": "ASSIGNED_TO"
+      },
+      {
+        "source": "shot_601",
+        "target": "artist_f",
+        "type": "ASSIGNED_TO"
+      }
+    ]
+  }
+}

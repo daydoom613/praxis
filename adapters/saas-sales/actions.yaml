@@ -1,0 +1,47 @@
+templates:
+  - id: executive_save
+    intents: [churn_risk]
+    keywords: [churn, cancel, downgrade, competitor]
+    action: Schedule executive business review with success plan and 90-day adoption roadmap
+    owner: Customer Success Manager
+    owner_from_risk: champion
+    action_type: schedule_meeting
+    priority: critical
+    base_confidence: 0.92
+    estimated_hours: 4.0
+
+  - id: renewal_push
+    intents: [renewal_opportunity]
+    keywords: [renew, expansion, upsell]
+    action: Propose multi-year renewal with usage-based expansion tier and onboarding workshop
+    owner: Account Executive
+    action_type: proposal
+    priority: high
+    base_confidence: 0.88
+    estimated_hours: 6.0
+
+  - id: support_bridge
+    intents: [support_escalation]
+    keywords: [outage, p1, escalation, blocked]
+    action: Open war-room bridge with engineering lead and commit SLA recovery plan to customer
+    owner: Support Lead
+    owner_from_risk: support
+    action_type: escalate
+    priority: critical
+    base_confidence: 0.90
+    estimated_hours: 2.0
+
+  - id: adoption_nudge
+    intents: [engagement]
+    keywords: [usage, adoption, training]
+    action: Launch targeted in-app adoption campaign for underused modules with CSM office hours
+    owner: Customer Success Manager
+    action_type: campaign
+    priority: medium
+    base_confidence: 0.84
+    estimated_hours: 3.0
+
+fallback:
+  action: Escalate account review to regional sales director
+  owner: Sales Director
+  action_type: escalate

@@ -1,0 +1,154 @@
+{
+  "organization_name": "CloudFlow SaaS",
+  "stats": {
+    "accounts": 3,
+    "deals": 3,
+    "interactions": 42
+  },
+  "memory_patterns": [
+    {
+      "issue_type": "churn_risk",
+      "issue_text": "usage decline competitor evaluation renewal at risk",
+      "resolution": "Executive business review with 90-day adoption roadmap reduced churn risk in 8 of 10 similar accounts",
+      "success_count": 8,
+      "failure_count": 2
+    },
+    {
+      "issue_type": "renewal_opportunity",
+      "issue_text": "expansion upsell multi-year renewal usage growth",
+      "resolution": "Multi-year renewal with onboarding workshop closed expansion in 6 of 7 deals",
+      "success_count": 6,
+      "failure_count": 1
+    },
+    {
+      "issue_type": "support_escalation",
+      "issue_text": "p1 outage escalation blocked production",
+      "resolution": "War-room bridge with engineering SLA recovery plan resolved P1 within 4 hours in 9 of 10 cases",
+      "success_count": 9,
+      "failure_count": 1
+    }
+  ],
+  "crm": {
+    "records": [
+      {
+        "id": "crm_acme_001",
+        "entity_id": "deal_acme_renewal",
+        "title": "Acme Corp — Renewal Opportunity",
+        "summary": "ARR $480K, renewal in 45 days, health score 62 (down from 81)",
+        "metadata": {"arr": 480000, "health_score": 62, "renewal_days": 45}
+      },
+      {
+        "id": "crm_acme_002",
+        "entity_id": "account_acme",
+        "title": "Account Profile — Acme Corp",
+        "summary": "Enterprise tier, 850 seats, champion: Sarah Chen (VP Ops)",
+        "metadata": {"tier": "enterprise", "seats": 850}
+      }
+    ]
+  },
+  "customer_history": [
+    {
+      "id": "hist_001",
+      "project_id": "account_acme",
+      "title": "Q3 Business Review",
+      "summary": "Customer raised integration concerns; follow-up promised within 2 weeks"
+    },
+    {
+      "id": "hist_002",
+      "project_id": "account_acme",
+      "title": "Support Ticket #8842",
+      "summary": "P1 API latency spike — resolved in 6 hours with RCA delivered"
+    },
+    {
+      "id": "hist_003",
+      "project_id": "account_acme",
+      "title": "Usage Alert",
+      "summary": "28% MoM decline in core workflow module adoption"
+    }
+  ],
+  "projects": [
+    {
+      "id": "account_acme",
+      "name": "Acme Corp",
+      "client_name": "Acme Corp",
+      "status": "active",
+      "deadline": "2026-08-15",
+      "risk_level": "high"
+    },
+    {
+      "id": "account_nova",
+      "name": "Nova Systems",
+      "client_name": "Nova Systems",
+      "status": "active",
+      "deadline": "2026-09-01",
+      "risk_level": "low"
+    },
+    {
+      "id": "account_orbit",
+      "name": "Orbit Logistics",
+      "client_name": "Orbit Logistics",
+      "status": "active",
+      "deadline": "2026-07-20",
+      "risk_level": "medium"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {"id": "account_acme", "label": "Account", "name": "Acme Corp", "status": "active", "health_score": 62},
+      {"id": "deal_acme_renewal", "label": "Deal", "name": "Acme Enterprise Renewal", "status": "at_risk", "value": 480000},
+      {"id": "contact_champion", "label": "Contact", "name": "Sarah Chen", "status": "disengaged", "role": "VP Ops"},
+      {"id": "signal_usage", "label": "UsageSignal", "name": "Core Workflow Usage", "status": "declining", "change_pct": -28},
+      {"id": "ticket_open", "label": "Ticket", "name": "P1 Integration Latency", "status": "open", "priority": "P1"},
+      {"id": "renewal_acme", "label": "Renewal", "name": "Acme Renewal Milestone", "status": "pending", "due_in_hours": 36, "project_id": "account_acme"},
+      {"id": "account_nova", "label": "Account", "name": "Nova Systems", "status": "active", "health_score": 88},
+      {"id": "deal_nova_expansion", "label": "Deal", "name": "Nova Expansion", "status": "healthy", "value": 120000},
+      {"id": "account_orbit", "label": "Account", "name": "Orbit Logistics", "status": "active", "health_score": 74}
+    ],
+    "edges": [
+      {"source": "account_acme", "target": "deal_acme_renewal", "type": "OWNS"},
+      {"source": "contact_champion", "target": "deal_acme_renewal", "type": "INFLUENCES"},
+      {"source": "signal_usage", "target": "deal_acme_renewal", "type": "AT_RISK"},
+      {"source": "ticket_open", "target": "account_acme", "type": "SUPPORTS"},
+      {"source": "deal_acme_renewal", "target": "renewal_acme", "type": "IMPACTS_RENEWAL"},
+      {"source": "account_nova", "target": "deal_nova_expansion", "type": "OWNS"}
+    ]
+  },
+  "renewal_slip_chain": [
+    {
+      "event_type": "usage_decline_detected",
+      "summary": "28% MoM usage decline detected on core workflow module",
+      "payload": {"project_id": "account_acme", "change_pct": -28},
+      "actor": "system"
+    },
+    {
+      "event_type": "champion_disengaged",
+      "summary": "Champion Sarah Chen missed last two QBR meetings",
+      "payload": {"project_id": "account_acme", "contact": "Sarah Chen"},
+      "actor": "csm"
+    },
+    {
+      "event_type": "competitor_eval",
+      "summary": "Customer mentioned evaluating competitor in renewal call notes",
+      "payload": {"project_id": "account_acme", "competitor": "RivalCloud"},
+      "actor": "ae"
+    },
+    {
+      "event_type": "support_escalation",
+      "summary": "P1 integration latency ticket reopened",
+      "payload": {"project_id": "account_acme", "ticket": "8842"},
+      "actor": "support"
+    },
+    {
+      "event_type": "pricing_objection",
+      "summary": "Customer requested 15% discount citing budget constraints",
+      "payload": {"project_id": "account_acme"},
+      "actor": "customer"
+    },
+    {
+      "event_type": "renewal_delayed",
+      "summary": "Renewal signature delayed pending executive approval",
+      "payload": {"project_id": "account_acme"},
+      "actor": "customer"
+    }
+  ]
+}

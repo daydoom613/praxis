@@ -1,0 +1,27 @@
+deadline_warning_hours: 48
+critical_confidence_threshold: 0.85
+
+severity_keywords:
+  clipping: critical
+  blocked: high
+  offline: high
+  power_alert: medium
+
+risk_entities:
+  primary_resource:
+    node_id: artist_a
+    type: artist_unavailable
+    risk_when: offline
+    severity: high
+    name: Cloth Artist
+  secondary_resource:
+    node_id: artist_b
+    type: capacity
+    default_status: online
+    name: Lighting Artist
+  infrastructure:
+    node_id: node_a
+    type: infrastructure
+    risk_when: power_alert
+    severity: medium
+    name: Render Node A

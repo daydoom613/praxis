@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  @apply rounded-xl border border-slate-800 bg-slate-900/80 p-5 shadow-lg backdrop-blur;
+}
+
+.btn-primary {
+  @apply rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-indigo-500 disabled:opacity-50;
+}
+
+.btn-success {
+  @apply rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-emerald-500;
+}
+
+.btn-danger {
+  @apply rounded-lg bg-rose-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-rose-500;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+}
+
+.badge-warning {
+  @apply badge bg-amber-500/20 text-amber-300;
+}
+
+.badge-success {
+  @apply badge bg-emerald-500/20 text-emerald-300;
+}
+
+.badge-pending {
+  @apply badge bg-indigo-500/20 text-indigo-300;
+}

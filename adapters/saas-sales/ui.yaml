@@ -1,0 +1,43 @@
+interaction_portal_title: Interaction Portal
+command_center_subtitle: Revenue Command Center
+
+demo_interaction:
+  project_id: account_acme
+  subject_id: deal_acme_renewal
+  source: crm_update
+  text: "Acme Corp usage dropped 28% this quarter and their champion mentioned evaluating a competitor before renewal."
+
+subject_options:
+  - id: deal_acme_renewal
+    label: "Acme Corp — Enterprise Renewal"
+  - id: deal_nova_expansion
+    label: "Nova Systems — Expansion"
+  - id: deal_orbit_pilot
+    label: "Orbit Logistics — Pilot"
+
+time_travel:
+  query_key: renewal_slip
+  title: "Why did Acme renewal slip?"
+  event_types:
+    - usage_decline_detected
+    - champion_disengaged
+    - competitor_eval
+    - support_escalation
+    - pricing_objection
+    - renewal_delayed
+  project_id: account_acme
+
+graph_highlights:
+  - account_acme
+  - deal_acme_renewal
+  - contact_champion
+  - signal_usage
+  - ticket_open
+
+node_colors:
+  Account: "#6366f1"
+  Deal: "#8b5cf6"
+  Contact: "#14b8a6"
+  Ticket: "#f59e0b"
+  UsageSignal: "#ef4444"
+  Renewal: "#ec4899"

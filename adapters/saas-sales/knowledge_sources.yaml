@@ -1,0 +1,21 @@
+playbooks:
+  - id: churn_save_playbook
+    title: Enterprise Churn Save Playbook
+    keywords: [churn, cancel, downgrade, competitor]
+    excerpt: "Within 24h: exec sponsor call, root-cause analysis, success plan with measurable adoption KPIs."
+
+  - id: renewal_playbook
+    title: Renewal Best Practices
+    keywords: [renew, contract, expansion]
+    excerpt: "Start renewal motion 90 days before term; align expansion to proven usage signals."
+
+product_docs:
+  - id: platform_sla
+    title: Platform SLA & Support Tiers
+    keywords: [sla, outage, p1, support]
+    excerpt: "Enterprise tier includes 1-hour P1 response and dedicated CSM with quarterly business reviews."
+
+  - id: usage_analytics
+    title: Usage Analytics Guide
+    keywords: [usage, adoption, dau, mau]
+    excerpt: "Accounts with >20% MoM usage decline for 2 consecutive months are flagged at-risk automatically."

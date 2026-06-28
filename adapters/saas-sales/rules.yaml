@@ -1,0 +1,29 @@
+deadline_warning_hours: 30
+critical_confidence_threshold: 0.85
+
+severity_keywords:
+  churn: critical
+  downgrade: critical
+  outage: high
+  escalation: high
+  renewal: high
+
+risk_entities:
+  champion:
+    node_id: contact_champion
+    type: stakeholder_risk
+    risk_when: disengaged
+    severity: high
+    name: Champion Contact
+  usage:
+    node_id: signal_usage
+    type: usage_decline
+    risk_when: declining
+    severity: critical
+    name: Product Usage
+  support:
+    node_id: ticket_open
+    type: support_backlog
+    risk_when: open
+    severity: high
+    name: Open P1 Ticket

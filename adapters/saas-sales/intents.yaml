@@ -1,0 +1,13 @@
+default_intent: account_review
+
+intents:
+  - id: churn_risk
+    keywords: [churn, cancel, downgrade, leaving, competitor]
+  - id: renewal_opportunity
+    keywords: [renew, expansion, upsell, upgrade, contract]
+  - id: support_escalation
+    keywords: [outage, bug, escalation, p1, blocked]
+  - id: engagement
+    keywords: [meeting, qbr, check-in, usage, adoption]
+  - id: escalation
+    keywords: [escalate, executive, urgent]

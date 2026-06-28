@@ -1,0 +1,21 @@
+playbooks:
+  - id: cloth_sim_sop
+    title: Cloth Simulation QC Playbook
+    keywords: [cloth, clipping, collision, sim, cape]
+    excerpt: "For interpenetration issues, increase collision tolerance by 0.02 and run 24-frame test before full sim."
+
+  - id: cache_invalidation
+    title: Cache Invalidation Protocol
+    keywords: [cache, upstream, rig, animation]
+    excerpt: "Upstream rig changes invalidate cloth, lighting, and comp caches — notify downstream departments within 1 hour."
+
+product_docs:
+  - id: hero_rig_spec
+    title: Hero Rig Technical Specification
+    keywords: [rig, armor, hero, asset]
+    excerpt: "Hero armor collision mesh must remain watertight; cape cloth uses separate collision proxy."
+
+  - id: delivery_sla
+    title: Client Delivery SLA
+    keywords: [delivery, deadline, milestone, client]
+    excerpt: "Film X hero sequence delivery SLA is 48 hours from final QC approval."

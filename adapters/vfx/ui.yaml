@@ -1,0 +1,50 @@
+interaction_portal_title: QC Portal
+command_center_subtitle: Production Command Center
+
+demo_interaction:
+  project_id: project_film_x
+  subject_id: "105"
+  source: qc_portal
+  text: "The cloth simulation on the hero's cape is clipping through the armor in shot 105, and the lighting feels too flat."
+
+subject_options:
+  - id: "105"
+    label: "Shot 105 — Hero Cape"
+  - id: "108"
+    label: "Shot 108"
+  - id: "112"
+    label: "Shot 112"
+
+time_travel:
+  query_key: delivery_slip
+  title: "Why did Film X delivery slip?"
+  event_types:
+    - client_change_request
+    - rig_updated
+    - animation_rework
+    - cache_invalidated
+    - lighting_blocked
+    - render_failed
+    - delivery_missed
+  project_id: project_film_x
+
+graph_highlights:
+  - shot_105
+  - asset_cloth
+  - asset_light
+  - asset_comp
+  - asset_rig
+  - asset_anim
+
+node_colors:
+  Shot: "#6366f1"
+  Asset: "#8b5cf6"
+  Artist: "#14b8a6"
+  RenderNode: "#f59e0b"
+  Milestone: "#ef4444"
+  Deal: "#6366f1"
+  Account: "#8b5cf6"
+  Contact: "#14b8a6"
+  Ticket: "#f59e0b"
+  UsageSignal: "#ef4444"
+  Renewal: "#ef4444"

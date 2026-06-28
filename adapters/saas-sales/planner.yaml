@@ -1,0 +1,16 @@
+pipeline:
+  - context
+  - dependency
+  - risk
+  - recommend
+
+skip_rules:
+  dependency:
+    - escalation_only
+  risk:
+    - intent:engagement
+
+routes:
+  escalation: context
+
+default_route: context

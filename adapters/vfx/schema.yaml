@@ -1,0 +1,36 @@
+domain: vfx
+name: VFX Production Studio
+
+primary_entity:
+  type: shot
+  label: Shot
+  id_prefix: shot_
+  graph_label: Shot
+
+nodes:
+  - Project
+  - Sequence
+  - Shot
+  - Asset
+  - Artist
+  - Department
+  - RenderNode
+  - Milestone
+  - ReviewNote
+
+edges:
+  - USES_ASSET
+  - DEPENDS_ON
+  - PASSES_CACHE_TO
+  - ASSIGNED_TO
+  - IMPACTS_DELIVERY
+  - PROCESSES
+
+departments:
+  - concept
+  - modeling
+  - rigging
+  - animation
+  - cloth_sim
+  - lighting
+  - compositing

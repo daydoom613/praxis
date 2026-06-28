@@ -1,0 +1,382 @@
+--- Page 1 ---
+Strategic Platform Overview
+Core Capabilities, Benchmarks & Nature Guru Creations Use Cases
+An AI-native graph + vector platform for connected intelligence, natural language querying,
+graph analytics, semantic retrieval, and agentic workflows.
+Open-source engine | Enterprise edition available
+Prepared by
+Samyama.AI Team
+Created:
+June 2026
+
+--- Page 2 ---
+Table of Contents
+Executive Summary .............................................................................................................................................. 3
+Project and Reference Links.................................................................................................................................. 3
+Vision, Mission and Positioning ............................................................................................................................. 4
+The Problem: Data Is Connected, But Most Systems Treat It as Isolated Records .................................................... 4
+The Solution: Graph + Vector + AI-Native Execution in One Platform ....................................................................... 5
+Core Capabilities ................................................................................................................................................. 6
+Community and Enterprise Edition Capability View ................................................................................................ 6
+Knowledge Graph Workloads: 11 Graphs Across Practical Domains ....................................................................... 7
+Benchmark and Validation Snapshot ..................................................................................................................... 7
+Broader Use Cases Beyond One Organization ........................................................................................................ 9
+Detailed Use Cases: Nature Guru Creations Studio Intelligence ........................................................................... 10
+Use Case 1: Project Delivery and Quality Control Graph ................................................................................... 10
+Project Delivery and Quality Control Graph Model ............................................................................................ 10
+Questions It Can Answer ................................................................................................................................. 11
+Operational Benefits ....................................................................................................................................... 11
+Use Case 2: VFX / CG Production Pipeline Intelligence ..................................................................................... 12
+VFX / CG Production Graph Model ................................................................................................................... 12
+Example Workflow.............................................................................................................................................. 13
+Pilot Recommendation ....................................................................................................................................... 14
+Suggested Talking Points .................................................................................................................................... 14
+
+--- Page 3 ---
+Executive Summary
+Samyama Graph is an open-source AI-native graph + vector database platform built by Samyama.AI, with an
+enterprise edition available for production deployments. It brings graph traversal, vector search, natural language
+querying, graph analytics, optimization and agentic integrations into a single high-performance engine.
+The broader problem it addresses is not limited to enterprises. Modern data is connected, dynamic and distributed
+across documents, systems, APIs, logs, transactions, identities, embeddings and workflows. Relational databases
+remain excellent for structured records and transactional workloads, but they are not designed to naturally answer
+relationship-heavy questions such as paths, communities, influence, shared identifiers, semantic similarity, multi-
+hop reasoning or connected risk propagation.
+Samyama Graph is designed to make connected knowledge easier to build, query, reason over and operationalize. It
+can support knowledge graphs for research, finance, cybercrime, supply chain, customer intelligence,
+infrastructure, sports analytics and broader digital knowledge networks.
+What it is Why it matters
+A graph + vector platform for connected intelligence, It helps users discover relationships, hidden patterns, paths,
+semantic search, graph analytics and AI-native retrieval. clusters and context that are hard to express in traditional
+relational joins.
+How it improves work Where it fits
+It reduces manual investigation effort, enables natural Cybercrime, fraud, AML, biomedical research, finance,
+language access, supports reusable graph models and supply chain, CRM, infrastructure, sports analytics,
+powers AI agents with trusted tools. enterprise knowledge, and where data is connected.
+Project and Reference Links
+Resource Purpose Link
+GitHub repository for https://github.com/samyama-ai/samyama-graph
+Open-source engine
+Samyama Graph
+Demo site for product https://samyama.dev/demo
+Product and demos
+walkthroughs
+Use-case pages and https://samyama.dev/use-cases
+Use cases
+product examples
+Published and preprint https://arxiv.org/search/cs?searchtype=author&query=Mandarapu,+M
+Papers / arXiv
+research by Mandarapu M.
+Biomedical, drug- https://github.com/orgs/samyama-ai/repositories
+Knowledge graphs and
+interactions, clinical-trials,
+GraphRAG
+cyber/telecom and more
+Vision, Mission and Positioning
+Vision: To become a trusted open intelligence layer where graphs, vectors and AI agents work together to connect
+knowledge, reveal hidden relationships and support better decisions.
+Mission: To provide an open, extensible and high-performance graph + vector engine that developers, researchers,
+investigators and organizations can use to build connected intelligence applications without stitching together
+multiple fragmented systems.
+
+--- Page 4 ---
+Positioning: Samyama Graph should not be positioned as only another database. It is better described as a
+connected intelligence platform: a graph-native data foundation that combines structured relationships, semantic
+retrieval, analytics, optimization and AI-native access.
+The Problem: Data Is Connected, But Most Systems Treat It as Isolated Records
+Relational databases are powerful when the structure is known, the schema is stable and the question is mainly
+record-oriented. However, many real-world questions are relationship-oriented. They ask who is connected to
+whom, what path connects two entities, which clusters are suspicious, what risk propagates through a network, or
+which documents and entities are semantically related.
+• Investigators need to link people, phone numbers, accounts, companies, documents and cases across many
+systems.
+• Researchers need to connect literature, trials, diseases, pathways, drugs and evidence across multiple knowledge
+sources.
+• Finance teams need to trace ownership, transactions, counterparties, risk signals and suspicious networks.
+• Operations teams need to map dependencies between applications, services, infrastructure, incidents and
+vulnerabilities.
+• AI applications need both semantic vector search and structured graph reasoning rather than prompt-only retrieval.
+The gap is that traditional systems often force users to perform repeated joins, manual lookups, exports,
+spreadsheets and custom scripts. Samyama Graph turns those disconnected records into a navigable and
+queryable relationship network.
+The Solution: Graph + Vector + AI-Native Execution in One Platform
+Samyama Graph models real-world data as entities and relationships, while also supporting vector search for
+semantic similarity. This allows a single platform to answer both exact relationship questions and meaning-based
+retrieval questions.
+• Graph traversal answers relationship questions such as paths, neighborhoods, influence, dependency and
+reachability.
+• Vector search answers semantic questions such as similarity, meaning, document context and AI retrieval.
+• Graph algorithms reveal central nodes, suspicious clusters, communities, shortest paths and network structure.
+• Natural language querying lowers the barrier for business users, analysts and investigators.
+• Agentic and MCP integrations allow AI assistants to use graph tools safely and consistently.
+• Optimization capabilities allow the graph itself to act as a model for routing, allocation, planning and decision
+support.
+
+--- Page 5 ---
+Core Capabilities
+Property graph engine OpenCypher-style querying
+Nodes, edges, labels and properties for modelling real-world Pattern matching and graph traversal using familiar graph
+relationships, with multiple property types including vector query concepts such as MATCH, WHERE, RETURN and
+support. CREATE.
+Hybrid graph + vector retrieval Natural language query
+Combines relationship traversal with HNSW-based vector Allows non-technical users to ask questions in plain English
+search for RAG, semantic search and AI-native knowledge and translate intent into graph queries.
+discovery.
+Graph algorithms Agentic enrichment
+PageRank, HITS, BFS, Dijkstra, SSSP, WCC, SCC, CDLP, MCP server generation, typed tool APIs and auto-discovery of
+triangle count, LCC, MaxFlow, MST and related analytics. graph schema for LLM tools and assistants.
+Optimization engine Scalable infrastructure
+Graph-native optimization model, reactive intelligence Rust-powered execution, RocksDB persistence, WAL,
+triggers and metaheuristic algorithms such as Jaya, Rao and snapshots, tenant isolation, quotas and enterprise
+TLBO. deployment options.
+Community and Enterprise Edition Capability View
+Samyama Graph is open source for community adoption and extensibility. The enterprise edition is intended for
+production environments that require operational controls, resilience, observability, auditability, high availability
+and accelerated workloads.
+Capability Area Included Capabilities Edition Position
+Property graph, OpenCypher-style query
+Core engine engine, RESP protocol, local ACID Community + Enterprise
+transactions
+RocksDB storage, WAL, multi-tenancy,
+Persistence Community + Enterprise
+namespace isolation and quotas
+Backup and restore, point-in-time recovery,
+Production data protection Enterprise
+scheduled backups and retention policies
+Prometheus metrics, health checks, slow
+Monitoring and operations query log, audit trail and admin RESP Enterprise
+commands
+Raft consensus base in community;
+High availability enhanced HA with HTTP Raft transport, Enhanced in Enterprise
+metrics and snapshot recovery in enterprise
+Vector search, RDF/SPARQL 1.1, graph
+algorithms, NLQ, graph-native planner, plan
+Advanced AI-native features Community + Enterprise
+cache, snapshots, visualizer UI, MCP server
+generation
+WGPU compute shaders, CUDA backend,
+GPU acceleration Enterprise
+GPU-accelerated PCA and vector operations
+Single-node development in community;
+Deployment production launch/systemd services and Enterprise for production ops
+Prometheus + alerting stack in enterprise
+
+--- Page 6 ---
+Knowledge Graph Workloads: 11 Graphs Across Practical Domains
+Over the last year, Samyama Graph has been exercised through 11 knowledge graph workloads across biomedical
+research, finance, supply chain, CRM/customer intelligence, network infrastructure, cyber/fraud analysis, sports
+analytics including cricket, and enterprise knowledge use cases. This is important because it shows that the
+platform is not limited to one vertical: the same graph + vector foundation can model many domains where
+relationships and context matter.
+Benchmark and Validation Snapshot
+The benchmark message should be presented as a snapshot of engineering validation rather than a decorative
+chart. The focus is scale, query coverage, loading capability and standards-based validation.
+Scale tested Loading performance
+74M+ nodes and 1B+ edges across large knowledge graph Snapshot loading completed in around 31 minutes in the
+snapshots. benchmark environment.
+Cross-KG query coverage LDBC SNB Interactive
+96 of 100 cross-knowledge-graph queries returned real data 21/21 queries passed on the benchmark workload.
+across the loaded graph sources.
+LDBC SNB BI LDBC FinBench
+16/20 queries passed, with BI-17+ timeout observed at scale. 40/40 queries passed for finance benchmark validation.
+LDBC Graphalytics Performance at scale
+12/12 algorithm validations passed across 6 algorithms and 2 Internal performance runs include query QPS, vector search
+datasets. and PageRank measurements across 10K, 100K and 1M node
+datasets.
+
+--- Page 7 ---
+Broader Use Cases Beyond One Organization
+Samyama Graph can be used wherever the problem is relationship-heavy, context-rich and difficult to solve using
+record-by-record search. This includes public-sector investigations, academic research, developer tools,
+community knowledge graphs, enterprise workflows, startup products and AI-native applications.
+Biomedical discovery Financial intelligence
+Connect papers, authors, diseases, genes, pathways, Trace accounts, transactions, counterparties, ownership,
+clinical trials, interventions and evidence. fraud rings and risk exposure.
+Supply chain resilience CRM and customer intelligence
+Map suppliers, components, products, locations, logistics Connect customers, products, campaigns, support history,
+paths and dependency risks. buying journeys and churn signals.
+Infrastructure and cybersecurity Sports analytics / cricket
+Map users, devices, services, vulnerabilities, incidents, Connect players, teams, innings, venues, match events,
+permissions and attack paths. form, partnerships and performance context.
+Enterprise knowledge and documents AI retrieval and agents
+Build a connected layer over policies, APIs, documents, Provide LLMs with trusted graph tools, semantic search,
+workflows, people, systems and tasks. provenance and structured context.
+
+--- Page 8 ---
+Detailed Use Cases: Nature Guru Creations Studio Intelligence
+Nature Guru Creations is positioned as a filmmaking studio creating original films and series while also delivering
+VFX and CG execution through an engineering-driven production pipeline. For a studio that works with producers,
+directors, investors, creative partners, artists, vendors and global prospects, the strongest Samyama Graph pitch is
+not a generic database story. It is a connected studio intelligence layer that helps the team manage projects,
+deadlines, missing inputs, quality issues, creative assets, production knowledge and VFX delivery context in one
+explainable graph.
+The two use cases below are designed for a partner/customer conversation: one around the project delivery control
+graph Sandeep was referring to, covering projects, deadlines, quality issues, missing inputs and follow-up gaps; and
+one around Nature Guru Creations' own VFX/CG production workflow.
+Use Case 1: Project Delivery and Quality Control Graph
+The Issue
+For a studio such as Nature Guru Creations, delivery depends on many moving commitments: projects, client
+expectations, shot lists, deadlines, artist tasks, quality reviews, missing inputs, pending approvals, vendor
+dependencies and final delivery packages. These details usually live across spreadsheets, production trackers,
+chats, email threads, folders and review notes. Each item may look manageable on its own, but delivery risk
+becomes visible only when all dependencies are connected.
+The risk is not only missing a task. The bigger risk is missing the reason behind delay or quality drift: which project is
+slipping, which shots are blocked, which inputs are still missing, which review notes are unresolved, which quality
+issues are repeating, which owner needs to act next, and which deadline may be affected.
+How Samyama Graph Solves It
+Samyama Graph can convert the production workspace into a project delivery graph where every project, milestone,
+shot, asset, task, owner, deadline, review note, quality issue, missing input and approval becomes connected.
+Instead of treating each tracker row as isolated, the studio can see how one missing plate, delayed asset,
+unresolved review comment or vendor dependency affects downstream shots, sequences and client delivery dates.
+A practical graph that shows active projects, upcoming deadlines, quality concerns, missing items, ownership and
+follow-up gaps in one connected workspace. The value is not just reporting status; it is making delivery risk visible
+early enough to act.
+Project Delivery and Quality Control Graph Model
+Model Element Description
+Entities / nodes Project, client, sequence, shot, asset, task, milestone,
+deadline, owner, artist, vendor, plate, reference, review
+note, quality issue, missing input, approval, delivery
+package and evidence item.
+Relationships / edges belongs_to_project, has_deadline, depends_on,
+blocked_by, missing_input_for, owned_by, assigned_to,
+reviewed_by, quality_issue_on, approval_pending,
+impacts_delivery, resolved_by and delivered_in.
+
+--- Page 9 ---
+Evidence properties Due date, priority, current status, owner, reviewer, issue
+severity, missing-item type, approval status, source
+system, timestamp, client note, confidence score,
+provenance and change history.
+Vector properties Embeddings for project briefs, review comments, quality
+notes, client feedback, production updates and delivery
+summaries for semantic similarity search.
+Graph analytics Deadline-risk propagation, blocker discovery, k-hop
+dependency traversal, central bottleneck identification,
+repeated quality issue clustering and impact paths from
+task delay to final delivery.
+Natural language access Team members can ask questions such as "which
+projects are at risk this week?" or "what missing inputs are
+blocking final delivery?"
+Questions It Can Answer
+• Which projects or sequences are at risk of missing the delivery deadline?
+• Which shots, assets or tasks are blocked because required inputs are missing?
+• Which quality issues are open, repeated or connected to the same asset, vendor or workflow stage?
+• Who owns the next action for each blocker, review note or approval gap?
+• What is the impact path from one delayed task to final client delivery?
+• Which deadlines are dependent on external plates, client approvals or vendor work?
+• What needs follow-up this week to avoid delivery slippage?
+• Which previous quality issues or review comments are similar to the current problem?
+Operational Benefits
+Early risk visibility Quality control
+Deadline risk, blockers and missing inputs become Review notes and quality issues stay connected to the
+visible before they affect final delivery. exact shot, asset, owner and version.
+Clear ownership Impact analysis
+Every blocker, approval and missing item can have a A delayed task or missing input can immediately show
+visible owner and next action. affected shots, milestones and delivery packages.
+Better follow-up discipline Reusable delivery knowledge
+The team can see what needs attention this week Similar past quality issues, fixes and review patterns
+instead of relying on memory or scattered chats. can be retrieved for faster resolution.
+Use Case 2: VFX / CG Production Pipeline Intelligence
+The Issue
+Nature Guru Creations describes its VFX and CG services as an integrated, engineering-driven production
+pipeline. VFX delivery depends on many connected moving parts: scripts, shot breakdowns, digital characters,
+plates, references, assets, rigs, simulations, vendors, artists, reviews, versions, approvals, delivery dates and
+client feedback.
+Traditional production trackers and folder structures can record tasks, but they often do not explain the full
+dependency network. When a character asset changes, multiple shots, renders, approvals and downstream
+
+--- Page 10 ---
+tasks may be affected. When a client asks for a change, the team needs to know exactly which shots, artists,
+versions and evidence are connected.
+How Samyama Graph Solves It
+Samyama Graph can act as a connected production brain for VFX and CG delivery. Every project, sequence,
+shot, asset, character, task, artist, version, review note, render, approval and delivery package can be
+represented as graph entities. Vector search can attach semantic meaning to scripts, creative briefs, notes,
+reference material and review comments.
+This allows the studio to move from file-and-task tracking to relationship-aware production intelligence: what
+changed, what is impacted, who owns it, which version is approved, which evidence supports delivery, and
+which past work can be reused for a new project.
+VFX / CG Production Graph Model
+Model Element Description
+Entities / nodes Project, client, script, sequence, shot, digital character,
+creature, asset, model, rig, texture, simulation, plate,
+task, artist, vendor, review note, version, render, approval
+and delivery milestone.
+Relationships / edges contains_shot, uses_asset, depends_on, assigned_to,
+reviewed_by, approved_by, version_of, blocked_by,
+reused_from, delivered_to, requested_change and
+linked_reference.
+Evidence properties Shot status, deadline, owner, review date, version
+number, approval status, render path, client feedback,
+change reason, risk level and provenance.
+Vector properties Embeddings for scripts, shot briefs, creative notes,
+reference descriptions, review comments, client feedback
+and delivery summaries.
+Graph analytics Dependency traversal, impact analysis, bottleneck
+detection, critical-path visibility, reusable asset discovery
+and project-risk propagation.
+Natural language access Production teams can ask questions such as "which
+approved shots use this character rig?" or "what will be
+impacted if this asset changes?"
+Questions It Can Answer
+• Which shots are affected if a digital character, rig, texture or simulation changes?
+• Which assets are reused across projects, sequences or client deliveries?
+• Which shots are blocked by pending approvals, missing plates or delayed artist tasks?
+• What is the shortest dependency path from a client change request to final delivery?
+• Which review comments are semantically similar to previous issues?
+• Which artists or vendors are central to current delivery risk?
+• Which approved version should be used for a final render or showreel reference?
+• Which previous VFX work can support a new pitch, project or investor conversation?
+
+--- Page 11 ---
+Operational Benefits
+Impact clarity Faster reviews
+A change to an asset, character or shot can Client notes, versions, approvals and evidence are
+immediately reveal affected downstream work. connected to the exact shots they affect.
+Reusable knowledge Delivery control
+Past assets, references and production patterns can be Dependencies, blockers and high-risk nodes become
+discovered for new projects. visible before they delay delivery.
+Explainable pipeline AI-ready production data
+The studio can show why a task, shot or version is Agents can safely query the graph for shot status,
+ready, blocked or approved. impact analysis and project context.
+Example Workflow
+• Ingest project briefs, production trackers, deadlines, review notes, quality logs, missing-input lists and VFX
+asset trackers.
+• Normalize people, companies, projects, shots, assets, artists, versions and touchpoints into graph
+entities.
+• Create two connected workspaces: a Project Delivery Control graph and a VFX Production graph.
+• Use graph traversal to identify missing inputs, quality blockers, deadline impact paths, shot dependencies and
+delivery risks.
+• Use vector search to find similar project briefs, quality notes, review comments and creative references.
+• Provide the team with visual graph views, natural language questions and prioritized next actions for delivery
+control.
+Pilot Recommendation
+A practical Nature Guru Creations pilot should be small and useful from day one. The first track can focus on one
+active or sample project with deadlines, shots, tasks, missing inputs, review notes, quality issues and approvals.
+The second track can focus on one VFX project or a sample set of shots, assets, versions and delivery packages. The
+success metric should be whether the graph helps the team find blockers, quality risks, deadline impact and
+reusable production knowledge faster than spreadsheets, chats and manual memory.
+• Phase 1: Define the project delivery control and VFX production graph schemas.
+• Phase 2: Ingest a sample set of projects, milestones, deadlines, shots, assets, review notes, quality issues and
+missing inputs.
+• Phase 3: Build visual exploration views for delivery risk, missing items, quality issues and production
+dependencies.
+• Phase 4: Add NLQ, similarity search and graph analytics for deadline impact, blocker discovery and VFX
+dependency analysis.
+• Phase 5: Review findings with the NGC team and decide whether the next step is partner positioning,
+internal adoption or a customer-facing demo.
+Suggested Talking Points
+• Samyama Graph is open source, with an enterprise edition for production-grade operations.
+• The platform solves a broader connected-data problem that relational systems do not naturally solve on
+their own.
+
+--- Page 12 ---
+• For Nature Guru Creations, the strongest pitch is connected studio intelligence: projects, deadlines, missing
+inputs, quality issues, assets, versions and evidence in one graph.
+• The Project Delivery graph directly supports deadline visibility, quality tracking, missing-input management,
+owner accountability and follow-up discipline.
+• The VFX Production graph supports shot dependency tracking, asset impact analysis, version provenance,
+review context and delivery confidence.
+• The key message is not only performance; it is making project, quality, creative and production knowledge
+visible, searchable, explainable and actionable.
+

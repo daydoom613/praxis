@@ -1,0 +1,11 @@
+default_intent: qc_feedback
+
+intents:
+  - id: remediation_cloth
+    keywords: [clip, clipping, interpenetration, collision, cloth, cape]
+  - id: remediation_lighting
+    keywords: [light, lighting, flat, dark, exposure]
+  - id: change_request
+    keywords: [change, update, revision, client note]
+  - id: escalation
+    keywords: [escalate, urgent, blocked, cannot proceed]
